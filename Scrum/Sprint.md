@@ -6,3 +6,4 @@ Hela scrum-teamet besvarar tre frågor som besvarar:
 där resultatet blir en Sprint Backlog
 
 **Daily Scrum**
+test
