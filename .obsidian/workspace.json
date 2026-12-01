@@ -6,7 +6,26 @@
       {
         "id": "507200ad7dc57df6",
         "type": "tabs",
-        "dimension": 60.72916666666666,
+        "children": [
+          {
+            "id": "3c4dd33d447ef0b7",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Scrum/Sprint.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Sprint"
+            }
+          }
+        ]
+      },
+      {
+        "id": "0734385389bfb436",
+        "type": "tabs",
         "children": [
           {
             "id": "c442da7151baed26",
@@ -14,29 +33,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Scrum.md",
+                "file": "Scrum/Generellt.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Scrum"
-            }
-          }
-        ]
-      },
-      {
-        "id": "8fe24619602d905e",
-        "type": "tabs",
-        "dimension": 39.270833333333336,
-        "children": [
-          {
-            "id": "3c4dd33d447ef0b7",
-            "type": "leaf",
-            "state": {
-              "type": "graph",
-              "state": {},
-              "icon": "lucide-git-fork",
-              "title": "Graph view"
+              "title": "Generellt"
             }
           }
         ]
@@ -209,7 +211,9 @@
   },
   "active": "3c4dd33d447ef0b7",
   "lastOpenFiles": [
-    "Scrum.md",
+    "Scrum/Sprint.md",
+    "Scrum",
+    "Scrum/Generellt.md",
     "Untitled.base",
     "Untitled.canvas",
     "Welcome.md"
