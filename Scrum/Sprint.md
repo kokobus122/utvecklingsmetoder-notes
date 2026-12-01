@@ -5,5 +5,7 @@ Hela scrum-teamet besvarar tre frågor som besvarar:
 - Developers gör en plan
 där resultatet blir en Sprint Backlog
 
-**Daily Scrum**
-test
+**Sprint Retrospective**
+Event sist i sprinten, efter Sprint Review
+- Man går igenom hur det gick med människorna, samarbetet, arbetssätt, verktyg, DoD, etc.
+- Sedan väljer teamet de förbättringar som de tycker verkar göra mest nytta och försöker utföra dem så snart som möjligt, oftast som en post i nästa **Sprint Backlog**
