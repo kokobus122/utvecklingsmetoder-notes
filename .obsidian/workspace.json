@@ -13,12 +13,24 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Scrum/MVP.md",
+                "file": "Scrum/Generellt.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "MVP"
+              "title": "Generellt"
+            }
+          },
+          {
+            "id": "be774b421371964f",
+            "type": "leaf",
+            "state": {
+              "type": "excalidraw",
+              "state": {
+                "file": "Excalidraw/Drawing 2026-12-01 13.01.40.excalidraw.md"
+              },
+              "icon": "excalidraw-icon",
+              "title": "Drawing 2026-12-01 13.01.40.excalidraw"
             }
           }
         ]
@@ -99,7 +111,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "Scrum/MVP.md",
+                "file": "Scrum/Generellt.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -186,15 +198,18 @@
       "templates:Insert template": false,
       "command-palette:Open command palette": false,
       "bases:Create new base": false,
-      "obsidian-git:Open Git source control": false
+      "obsidian-git:Open Git source control": false,
+      "obsidian-excalidraw-plugin:New drawing": false
     }
   },
   "active": "c442da7151baed26",
   "lastOpenFiles": [
-    "Scrum/Generellt.md",
     "Scrum/MVP.md",
-    "Scrum/Sprint.md",
+    "Excalidraw/Drawing 2026-12-01 13.01.40.excalidraw.md",
+    "Excalidraw",
+    "Scrum/Generellt.md",
     "Agila manifestet/Principer.md",
+    "Scrum/Sprint.md",
     "Agila manifestet",
     "Scrum",
     "Untitled.base",
