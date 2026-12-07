@@ -12,5 +12,3 @@
 11. De bästa arkitekturerna, kraven och designerna växer fram ur självorganiserande team.
 12. Med jämna mellanrum reflekterar teamet över hur det kan bli mer effektivt, och justerar sitt
 	beteende
-
-test
