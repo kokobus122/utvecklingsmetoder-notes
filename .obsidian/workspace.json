@@ -13,24 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Kanban/Generellt.md",
+                "file": "Kanban/Jämförelse.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Generellt"
-            }
-          },
-          {
-            "id": "be774b421371964f",
-            "type": "leaf",
-            "state": {
-              "type": "excalidraw",
-              "state": {
-                "file": "Excalidraw/Drawing 2026-12-01 13.01.40.excalidraw.md"
-              },
-              "icon": "excalidraw-icon",
-              "title": "Drawing 2026-12-01 13.01.40.excalidraw"
+              "title": "Jämförelse"
             }
           }
         ]
@@ -204,13 +192,16 @@
   },
   "active": "c442da7151baed26",
   "lastOpenFiles": [
-    "Scrum/Generellt.md",
     "Kanban/Generellt.md",
+    "Kanban/Jämförelse.md",
+    "DevOps och CI, CD/Generellt.md",
+    "Excalidraw/Drawing 2026-12-01 13.01.40.excalidraw.md",
+    "DevOps och CI, CD",
+    "Scrum/Generellt.md",
     "Retro/Retro dag 2.md",
     "Kanban",
     "Agila manifestet/Principer.md",
     "Retro",
-    "Excalidraw/Drawing 2026-12-01 13.01.40.excalidraw.md",
     "Scrum/MVP.md",
     "Excalidraw",
     "Scrum/Sprint.md",
